@@ -1,6 +1,9 @@
 streamlit
 python-dotenv
 langchain
+langchain-groq
+langchain-community
+langchain-core
 groq
 chromadb
 sentence-transformers
