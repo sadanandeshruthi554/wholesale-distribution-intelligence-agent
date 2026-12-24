@@ -1,0 +1,11 @@
+product_id,product_name,supplier_name,category,unit,units_per_carton,list_price_inr_per_carton,suggested_alternative_id,substitution_notes
+BIS100,Sunrise Glucose Biscuits,Sunrise Foods,Biscuits,Carton,24,1800,BIS200,Check customer approval
+BIS200,Sunrise Marie Biscuits,Sunrise Foods,Biscuits,Carton,24,1750,BIS100,Check customer approval
+BIS300,Crunchy Cream Biscuits,Golden Bake Ltd,Biscuits,Carton,20,1950,BIS200,Different brand and pack count
+OIL100,PureDrop Sunflower Oil 1L,PureDrop Oils,Cooking Oil,Carton,12,1450,OIL200,Different oil type; customer approval
+OIL200,PureDrop Groundnut Oil 1L,PureDrop Oils,Cooking Oil,Carton,12,1600,OIL100,Different oil type; customer approval
+SOAP100,FreshCare Bath Soap,FreshCare Consumer,Personal Care,Carton,48,900,SOAP200,Check formulation and customer approval
+SOAP200,FreshCare Herbal Soap,FreshCare Consumer,Personal Care,Carton,48,960,SOAP100,Different formulation; customer approval
+DET100,Sparkle Detergent 1kg,Sparkle Homecare,Home Care,Carton,10,2100,DET200,Compare total weight and customer approval
+DET200,Sparkle Detergent 500g,Sparkle Homecare,Home Care,Carton,20,2200,DET100,Compare pack size and customer approval
+TEA100,Hilltop Tea 500g,Hilltop Beverages,Beverages,Carton,12,2400,,No substitute specified

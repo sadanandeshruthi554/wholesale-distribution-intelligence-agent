@@ -1,0 +1,7 @@
+supplier_id,supplier_name,product_ids,standard_lead_time,illustrative_delay_risk,contact_email
+SUP-01,Sunrise Foods,BIS100;BIS200,3-5 days,Medium,orders@sunrise.example
+SUP-02,Golden Bake Ltd,BIS300,2-4 days,Low,sales@goldenbake.example
+SUP-03,PureDrop Oils,OIL100;OIL200,4-6 days,Medium,supply@puredrop.example
+SUP-04,FreshCare Consumer,SOAP100;SOAP200,2-3 days,Low,wholesale@freshcare.example
+SUP-05,Sparkle Homecare,DET100;DET200,3-4 days,Medium,orders@sparkle.example
+SUP-06,Hilltop Beverages,TEA100,5-7 days,High,sales@hilltop.example

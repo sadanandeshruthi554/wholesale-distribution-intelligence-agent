@@ -1,0 +1,9 @@
+order_id,customer_id,customer_name,product_id,quantity_cartons,required_delivery_date,order_status,priority,credit_status
+ORD-1001,SHOP-001,Kiran Wholesale,BIS100,500,2026-10-25,Pending,High,Credit approved
+ORD-1002,SHOP-002,Lakshmi Traders,BIS100,100,2026-10-25,Confirmed,High,Credit approved
+ORD-1003,SHOP-003,Metro General Wholesale,OIL100,200,2026-10-26,Pending,Medium,Credit approved
+ORD-1004,SHOP-004,Sai Distributors,SOAP100,150,2026-10-25,Confirmed,High,Credit approved
+ORD-1005,SHOP-005,Vijaya Wholesale Mart,DET100,80,2026-10-27,Pending,Medium,Credit approved
+ORD-1006,SHOP-006,Ravi Stores Supply,BIS200,120,2026-10-26,Pending,Medium,Credit approved
+ORD-1007,SHOP-001,Kiran Wholesale,OIL100,100,2026-10-28,Pending,Low,Credit approved
+ORD-1008,SHOP-007,Cityline Wholesale,TEA100,70,2026-10-25,Pending,High,Credit approved

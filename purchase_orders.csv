@@ -1,0 +1,6 @@
+purchase_order_id,supplier_id,product_id,quantity_cartons,order_date,expected_arrival_date,shipment_status,shipment_notes
+PO-501,SUP-01,BIS100,200,2026-10-18,2026-10-27,Delayed,Supplier reported transport delay
+PO-502,SUP-03,OIL100,300,2026-10-19,2026-10-26,In transit,Tracking update received
+PO-503,SUP-04,SOAP100,200,2026-10-20,2026-10-25,Confirmed,Supplier confirmed dispatch
+PO-504,SUP-06,TEA100,150,2026-10-16,2026-10-24,At risk,Supplier has capacity constraints
+PO-505,SUP-05,DET100,120,2026-10-20,2026-10-27,Confirmed,Awaiting dispatch

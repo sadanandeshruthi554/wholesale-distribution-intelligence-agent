@@ -1,0 +1,4 @@
+complaint_id,customer_id,order_id,product_id,complaint_description,reported_date,status,latest_note
+CMP-001,SHOP-002,ORD-1002,BIS100,Customer reports 5 cartons missing,2026-10-22,Open,Invoice and proof of delivery requested
+CMP-002,SHOP-004,ORD-1004,SOAP100,Outer cartons damaged on arrival,2026-10-23,Investigating,Photos received; warehouse review pending
+CMP-003,SHOP-006,ORD-1006,BIS200,Asked why delivery date changed,2026-10-23,Open,Check supplier shipment and order timeline
