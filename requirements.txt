@@ -4,6 +4,8 @@ langchain
 langchain-groq
 langchain-community
 langchain-core
+langchain-chroma
+langchain-huggingface
 groq
 chromadb
 sentence-transformers
